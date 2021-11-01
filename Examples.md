@@ -61,3 +61,24 @@ const updateApp = await await repoClient.Put(`app/${newApp.data.id}`, newApp);
 ```
 
 ## SaaS
+
+```javascript
+import { QlikSaaSClient } from "qlik-rest-api";
+
+const saasClient = new QlikSaaSClient(someConfig);
+
+// create new app
+const newApp = await saasClient.Post("apps", {
+  attributes: {
+    name: "My New App",
+    description: "My new Qlik SaaS app",
+  },
+});
+
+// update app's name
+const updateAppName = await saas.Put(`apps/${newApp.data.attributes.id}`, {
+  attributes: {
+    name: "My New App (updated name)",
+  },
+});
+```
