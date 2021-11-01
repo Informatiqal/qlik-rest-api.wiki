@@ -4,7 +4,7 @@
 
 - Repository
 - Proxy
-- Engine
+- Engine Rest API
 - Generic - client that is not bound to any specific service
 
 ### Qlik Sense Cloud
@@ -21,9 +21,5 @@
   - [Session](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#session)
   - [Ticket](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#ticket)
   - [SaaS](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#saas)
-- Services
-  - Engine
-  - Proxy
-  - Repository
-  - Generic
+- [Services](https://github.com/Informatiqal/qlik-rest-api/wiki/Services)
 - Examples
