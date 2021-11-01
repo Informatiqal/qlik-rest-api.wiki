@@ -1,6 +1,7 @@
 # Qlik REST API
 
 - [Home](https://github.com/Informatiqal/qlik-rest-api/wiki)
+- [NodeJS vs Browser](https://github.com/Informatiqal/qlik-rest-api/wiki/node-vs-browser)
 - [Authentication](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication)
   - [certificates](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#certificates)
   - [header](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#header)
