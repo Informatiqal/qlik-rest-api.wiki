@@ -1,3 +1,5 @@
+## NOT AFFILIATED WITH QLIK
+
 `qlik-rest-api` is a NodeJS package designed to communicate with various Qlik Sense REST API services (QSEoW and Qlik SaaS)
 
 ### Qlik Sense Enterprise on Windows (QSEoW)
