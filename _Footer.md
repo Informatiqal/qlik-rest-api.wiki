@@ -1,0 +1,1 @@
+Documentation for all methods can be found [here](https://informatiqal.github.io/qlik-rest-api/modules.html)
