@@ -12,3 +12,5 @@
 - [Services](https://github.com/Informatiqal/qlik-rest-api/wiki/Services)
 - [FormData](https://github.com/Informatiqal/qlik-rest-api/wiki/FormData)
 - [Examples](https://github.com/Informatiqal/qlik-rest-api/wiki/Examples)
+  - [QSEoW](https://github.com/Informatiqal/qlik-rest-api/wiki/Examples#qseow)
+  - [SaaS](https://github.com/Informatiqal/qlik-rest-api/wiki/Examples#saas)
