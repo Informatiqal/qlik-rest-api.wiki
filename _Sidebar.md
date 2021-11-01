@@ -10,4 +10,5 @@
   - [Ticket](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#ticket)
   - [SaaS](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#saas)
 - [Services](https://github.com/Informatiqal/qlik-rest-api/wiki/Services)
+- [FormData](https://github.com/Informatiqal/qlik-rest-api/wiki/FormData)
 - [Examples](https://github.com/Informatiqal/qlik-rest-api/wiki/Examples)
