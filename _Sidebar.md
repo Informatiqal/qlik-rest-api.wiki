@@ -1,4 +1,16 @@
 # Qlik REST API
 
-- [Home](https://github.com/Informatiqal/qlik-rest-api/wiki)
-- [Authentication](https://github.com/Informatiqal/automatiqal/wiki/Authentication)
+- [Home](https://github.com/Informatiqal/qlik-repo-api/wiki)
+- [Authentication](https://github.com/Informatiqal/qlik-repo-api/wiki/Authentication)
+  - [certificates](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#certificates)
+  - [header](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#header)
+  - [JWT](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#jwt)
+  - [Session](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#session)
+  - [Ticket](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#ticket)
+  - [SaaS](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#saas)
+- Services
+  - Engine
+  - Proxy
+  - Repository
+  - Generic
+- Examples
