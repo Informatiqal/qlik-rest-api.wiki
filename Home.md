@@ -24,3 +24,5 @@
 - [Services](https://github.com/Informatiqal/qlik-rest-api/wiki/Services)
 - [FormData](https://github.com/Informatiqal/qlik-rest-api/wiki/FormData)
 - [Examples](https://github.com/Informatiqal/qlik-rest-api/wiki/Examples)
+
+### Developer documentations of all methods can be found [here](https://informatiqal.github.io/qlik-rest-api/modules.html)
