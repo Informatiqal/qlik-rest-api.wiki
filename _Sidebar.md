@@ -9,6 +9,7 @@
   - [Session](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#session)
   - [Ticket](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#ticket)
   - [SaaS](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#saas)
+  - [SaaS](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication#saas-oauth-machine-to-machine)
 - [Services](https://github.com/Informatiqal/qlik-rest-api/wiki/Services)
 - [FormData](https://github.com/Informatiqal/qlik-rest-api/wiki/FormData)
 - [Examples](https://github.com/Informatiqal/qlik-rest-api/wiki/Examples)
