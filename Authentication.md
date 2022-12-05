@@ -120,3 +120,20 @@ const config = {
 const saasClient = new QlikSaaSClient(config);
 const result = await saasClient.Get("items");
 ```
+
+## SaaS OAuth (machine-to-machine)
+
+```javascript
+import { QlikSaaSClient } from "qlik-rest-api";
+
+const config = {
+  host: "some-tenant.qlikcloud.com",
+  authentication: {
+    client_id: "467c467c467c467c467c467c467c467c",
+    client_secret: "ad96ad96ad96ad96ad96ad96ad96ad96ad96ad96ad96ad96ad96...",
+  },
+};
+
+const saasClient = new QlikSaaSClient(config);
+const result = await saasClient.Get("items");
+```
